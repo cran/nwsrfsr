@@ -1,6 +1,6 @@
-35de39e14e07513a0805e03836ec69eb *DESCRIPTION
+a954a844ad9e72593120bd3585979a10 *DESCRIPTION
 71cce7dcc8d7ebc5f381e2badb0a4035 *NAMESPACE
-aabe97264082527a1ffaa946ec0bb2be *NEWS.md
+e0fbcf1e2f29a5ee5764ce9c2d176825 *NEWS.md
 23450808b4b9dff613474d9bd2073c3c *R/adjustq.R
 5eecc4de8289a72de5c099bf54b13026 *R/data.R
 c18c286c957b56a0fa119b6a60c9c9f7 *R/nwsrfs-run.R
@@ -64,8 +64,8 @@ d939d08d2c07533b765b372814d31ff2 *man/uh2p_get_scale_r.Rd
 d83084eeb13105926b921151798820ee *man/uh2p_seek2.Rd
 9fc2a95efceeca1e0104e0d62f67feaf *man/update_pars.Rd
 c6f55eaa9312796161113ab353f23e2f *src/FA.f90
-cd5d569bd69104cb4eb5bfd9385266fd *src/Makevars
-6a8cef78952e840cc46039ba11abe39b *src/Makevars.win
+d5c7bcc24dd27982a6175a499dddbb3b *src/Makevars
+f435e2bf0c41453804e7e40a7747c407 *src/Makevars.win
 3e4c7a28c9bf5ed4fc94142437dfb9e2 *src/PACK19.f
 8d58326d902a2c5523b844b0442f31c4 *src/aesc19.f
 bf209386333e772bba5023b79dc64200 *src/blockdata_fatlgk.f
